@@ -1,0 +1,45 @@
+body {
+    background-color: grey;
+}
+
+h1 {
+    text-align: center;
+    color: red;
+    font-size: 5vw;
+    font-family: cursive;
+}
+
+.first-info {
+    text-align: center;
+    color: blue;
+    font-family: "Arial Black";
+    font-size: 1.5vw;
+    cursor: pointer;
+}
+
+.article {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    max-width: 80%;
+    margin: 20px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.article img {
+    height: 15vw;
+    width: 15vw;
+    border-radius: 8px;
+}
+
+.info {
+    flex: 1;
+    font-size: 1.2vw;
+    line-height: 1.5;
+}
+
+.first-info:hover {
+    text-decoration: underline;
+}
